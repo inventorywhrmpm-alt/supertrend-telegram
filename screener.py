@@ -7,7 +7,7 @@ import pandas_ta as ta
 import requests
 import yfinance as yf
 
-MAX_SELECTED_STOCKS = 10
+MAX_SELECTED_STOCKS = 100
 
 
 def send_telegram_message(bot_token: str, chat_id: str, message: str) -> tuple[bool, str]:
